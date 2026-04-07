@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excluir Tarefa</title>
+</head>
+<body>
+    <div class="container"></div>
+        <p class="fs1">Você realmente deseja excluir essa tarefa?</p>
+        <p class="fs2">Detalhes da Tarefa</p>
+        <p class="fs3">
+           <br> Titulo:{{ tarefa.Titulo }}
+           <br> Descrição:{{ tarefa.Decricao }}
+           <br> Data de Vencimento:{{ tarefa.Vencimento}}
+           <br> Status:{{ tarefa.Status }}
+        </p>
+        <form method="POST"></form>
+        {%crsf_token%}
+     <button type="submit" href="#" class="btn btn-danger">Excluir</a>
+     <a href="{% url 'tasks' %}" class="btn btn-secondary">Cancelar</a>
+</body>
+</html>
